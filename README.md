@@ -1,5 +1,4 @@
 <h1 align="center">Hi 👋, I'm @RawkFX</h1>
-<h3 align="center">👀 With more than 4 years of experience in the field and with 6 years of studies in the field of informatics, successfully completed, I work as a Software Engineer as my main full time job.</h3>
 
 ![snake game](https://raw.githubusercontent.com/RawkFX/RawkFX/output/snake.svg)
 
@@ -14,9 +13,6 @@
 <p align="left">
     <a href="https://dev.to/rawkfx" target="blank">
         <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="rawkfx" height="30" width="40" />
-    </a>
-    <a href="https://linkedin.com/in/răzvan-pîrvan-3316b4150" target="blank">
-        <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="răzvan-pîrvan-3316b4150" height="30" width="40" />
     </a>
 </p>
 <h3 align="left">Dev Languages:</h3>
